@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de Fixação: Preposições em Inglês</title>
+    <!-- Tailwind CSS para design moderno e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #f8fafc;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .tab-active {
+            border-bottom: 4px solid #4f46e5;
+            color: #4f46e5;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col justify-between">
+
+    <!-- Header -->
+    <header class="bg-slate-900 text-white py-6 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <h1 class="text-3xl font-bold flex items-center gap-3">
+                    <i class="fa-solid fa-graduation-cap text-indigo-400"></i> Preposition Practice App
+                </h1>
+                <p class="text-slate-400 mt-1">Domine 20 preposições essenciais com 200 exercícios focados e guia situacional visual</p>
+            </div>
+            <div class="flex gap-2">
+                <span class="bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 px-3 py-1 rounded-full text-xs font-semibold">20 Preposições</span>
+                <span class="bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full text-xs font-semibold">200 Questões</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegação por Abas -->
+    <div class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 flex justify-around md:justify-start gap-8">
+            <button onclick="switchTab('visual')" id="tab-visual" class="tab-active py-4 px-2 focus:outline-none transition-all flex items-center gap-2">
+                <i class="fa-solid fa-image"></i> Guia Situacional Visual
+            </button>
+            <button onclick="switchTab('interactive')" id="tab-interactive" class="py-4 px-2 focus:outline-none transition-all flex items-center gap-2 text-slate-500 hover:text-slate-800">
+                <i class="fa-solid fa-gamepad"></i> Treino Interativo
+            </button>
+            <button onclick="switchTab('print')" id="tab-print" class="py-4 px-2 focus:outline-none transition-all flex items-center gap-2 text-slate-500 hover:text-slate-800">
+                <i class="fa-solid fa-print"></i> Modo Apostila (Imprimir)
+            </button>
+        </div>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-6xl w-full mx-auto px-4 py-8 flex-grow">
+
+        <!-- ABA 1: GUIA SITUACIONAL VISUAL -->
+        <section id="content-visual" class="space-y-8">
+            <div class="bg-indigo-50 border border-indigo-100 p-6 rounded-2xl">
+                <h2 class="text-xl font-bold text-indigo-900 mb-2">Por que associar preposições a imagens?</h2>
+                <p class="text-indigo-950 text-base leading-relaxed">
+                    Preposições não devem ser traduzidas literalmente. O cérebro fixa melhor quando associamos uma <strong>relação espacial ou situacional</strong> a um cenário da vida real. Veja abaixo alguns exemplos clássicos representados de forma visual.
+                </p>
+            </div>
+
+            <!-- Grid de Imagens Situacionais -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Cartão 1: Under -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-56 bg-slate-100 overflow-hidden relative">
+                        <img src="http://googleusercontent.com/image_collection/image_retrieval/10735743579178107538_0" alt="Gato debaixo da mesa" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase shadow">Under</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-900 mb-1">Abaixo / Debaixo de</h3>
+                        <p class="text-xs text-slate-500 uppercase font-semibold tracking-wider mb-3">Relação de Posição física</p>
+                        <p class="text-sm text-slate-600 italic">"The cat is sleeping peacefully <strong>under</strong> the table."</p>
+                        <p class="text-xs text-slate-500 mt-2">(O gato está dormindo tranquilamente debaixo da mesa.)</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 2: On -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-56 bg-slate-100 overflow-hidden relative">
+                        <img src="http://googleusercontent.com/image_collection/image_retrieval/13565815041477253587_0" alt="Chaves sobre a mesa" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase shadow">On</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-900 mb-1">Sobre / Em cima de</h3>
+                        <p class="text-xs text-slate-500 uppercase font-semibold tracking-wider mb-3">Superfície física</p>
+                        <p class="text-sm text-slate-600 italic">"Don't forget that your keys are right <strong>on</strong> the wooden table."</p>
+                        <p class="text-xs text-slate-500 mt-2">(Não se esqueça de que suas chaves estão bem em cima da mesa de madeira.)</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 3: At -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-56 bg-slate-100 overflow-hidden relative">
+                        <img src="http://googleusercontent.com/image_collection/image_retrieval/2768063508583852333_0" alt="Pessoas em reunião no escritório" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase shadow">At</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-900 mb-1">Em / No / Na (Local de Atividade)</h3>
+                        <p class="text-xs text-slate-500 uppercase font-semibold tracking-wider mb-3">Ponto ou local específico</p>
+                        <p class="text-sm text-slate-600 italic">"The whole marketing team is meeting <strong>at</strong> the office today."</p>
+                        <p class="text-xs text-slate-500 mt-2">(Toda a equipe de marketing está reunida no escritório hoje.)</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 4: Through -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-56 bg-slate-100 overflow-hidden relative">
+                        <img src="http://googleusercontent.com/image_collection/image_retrieval/9286583722773052936_0" alt="Pessoas andando no túnel" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase shadow">Through</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-900 mb-1">Através de / Por dentro de</h3>
+                        <p class="text-xs text-slate-500 uppercase font-semibold tracking-wider mb-3">Movimento em espaço 3D</p>
+                        <p class="text-sm text-slate-600 italic">"They enjoy walking <strong>through</strong> the brightly illuminated tunnel."</p>
+                        <p class="text-xs text-slate-500 mt-2">(Eles gostam de caminhar através do túnel brilhantemente iluminado.)</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 5: With -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-56 bg-slate-100 overflow-hidden relative">
+                        <img src="http://googleusercontent.com/image_collection/image_retrieval/4494365339930386528_0" alt="Café com biscoito" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase shadow">With</span>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-900 mb-1">Com (Companhia / Conexão)</h3>
+                        <p class="text-xs text-slate-500 uppercase font-semibold tracking-wider mb-3">Acompanhamento e suporte</p>
+                        <p class="text-sm text-slate-600 italic">"I usually start my cold mornings having coffee <strong>with</strong> cookies."</p>
+                        <p class="text-xs text-slate-500 mt-2">(Eu costumo começar minhas manhãs frias tomando café com biscoitos.)</p>
+                    </div>
+                </div>
+
+                <!-- Cartão Informativo de Auxílio -->
+                <div class="bg-gradient-to-br from-indigo-900 to-slate-800 text-white rounded-2xl p-6 flex flex-col justify-between shadow-md">
+                    <div>
+                        <h3 class="text-xl font-bold text-indigo-300 mb-2">Pronto para testar?</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Agora que você visualizou os cenários práticos, teste seu conhecimento. Temos 200 exercícios divididos metodicamente!
+                        </p>
+                    </div>
+                    <button onclick="switchTab('interactive')" class="w-full bg-white hover:bg-slate-100 text-slate-900 font-bold py-3 rounded-xl transition text-center text-sm shadow">
+                        Ir para o Treino Interativo <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABA 2: TREINO INTERATIVO -->
+        <section id="content-interactive" class="hidden space-y-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-4 rounded-xl border border-slate-200">
+                <div>
+                    <span class="text-xs font-bold uppercase text-slate-500">Filtrar por Categoria</span>
+                    <div class="flex flex-wrap gap-2 mt-1">
+                        <button onclick="filterInteractive('all')" id="filter-all" class="bg-indigo-600 text-white text-xs font-semibold px-4 py-2 rounded-lg transition">Todas (200)</button>
+                        <button onclick="filterInteractive('Tempo')" id="filter-tempo" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2 rounded-lg transition">Tempo (30)</button>
+                        <button onclick="filterInteractive('Lugar')" id="filter-lugar" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2 rounded-lg transition">Lugar & Posição (80)</button>
+                        <button onclick="filterInteractive('Movimento')" id="filter-movimento" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2 rounded-lg transition">Direção & Movimento (50)</button>
+                        <button onclick="filterInteractive('Conexões')" id="filter-conexoes" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2 rounded-lg transition">Outras Relações (40)</button>
+                    </div>
+                </div>
+                <div class="text-right flex items-center gap-4 self-end md:self-auto">
+                    <div>
+                        <p class="text-xs text-slate-500 font-semibold uppercase">Pontuação</p>
+                        <p class="text-2xl font-bold text-slate-800" id="score-counter">0 / 0</p>
+                    </div>
+                    <button onclick="resetScore()" class="text-slate-500 hover:text-red-500 p-2 text-sm rounded-lg hover:bg-slate-100 transition" title="Zerar Pontuação">
+                        <i class="fa-solid fa-arrow-rotate-left text-lg"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quiz Play Area -->
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-sm">
+                <div class="flex justify-between items-center mb-6">
+                    <span id="quiz-preposition-badge" class="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full uppercase">Preposição</span>
+                    <span id="quiz-progress-text" class="text-sm text-slate-500 font-medium">Questão 1 de 200</span>
+                </div>
+
+                <!-- Barra de Progresso -->
+                <div class="w-full bg-slate-100 rounded-full h-2 mb-6">
+                    <div id="quiz-progress-bar" class="bg-indigo-600 h-2 rounded-full transition-all duration-300" style="width: 1%"></div>
+                </div>
+
+                <!-- Pergunta -->
+                <div class="mb-8">
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-900 mb-4" id="quiz-question-sentence">The meeting starts ___ 9 AM tomorrow.</h3>
+                    <p class="text-sm text-slate-500" id="quiz-translation-help"><i class="fa-regular fa-lightbulb"></i> Tradução: "A reunião começa ___ 9 horas da manhã amanhã."</p>
+                </div>
+
+                <!-- Opções de Resposta -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="quiz-options-container">
+                    <!-- Gerado Dinamicamente -->
+                </div>
+
+                <!-- Bloco de Feedback/Explicação (Oculto Inicialmente) -->
+                <div id="quiz-feedback" class="hidden mt-6 p-5 rounded-xl border">
+                    <div class="flex items-start gap-3">
+                        <span id="feedback-icon" class="text-xl"></span>
+                        <div>
+                            <h4 id="feedback-title" class="font-bold text-lg">Feedback</h4>
+                            <p id="feedback-explanation" class="text-sm mt-1">Explicação completa da regra aqui.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navegação do Quiz -->
+                <div class="flex justify-between items-center mt-8 border-t border-slate-100 pt-6">
+                    <button onclick="prevQuestion()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-4 py-2 rounded-xl transition text-sm">
+                        <i class="fa-solid fa-arrow-left mr-1"></i> Anterior
+                    </button>
+                    <button onclick="nextQuestion()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-2.5 rounded-xl transition text-sm flex items-center gap-1 shadow">
+                        Próxima <i class="fa-solid fa-arrow-right ml-1"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABA 3: MODO APOSTILA -->
+        <section id="content-print" class="hidden space-y-6">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-indigo-50 border border-indigo-100 p-6 rounded-2xl">
+                <div>
+                    <h2 class="text-lg font-bold text-indigo-900">Versão Pronta para Impressão ou Cópia</h2>
+                    <p class="text-indigo-950 text-sm mt-1">Todas as 200 questões estruturadas em ordem com gabarito explicativo no final da página.</p>
+                </div>
+                <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-xl transition flex items-center gap-2 text-sm shadow">
+                    <i class="fa-solid fa-print"></i> Imprimir Apostila Completa
+                </button>
+            </div>
+
+            <!-- Lista Completa de Exercícios por Preposição -->
+            <div id="print-exercises-container" class="space-y-12 bg-white border border-slate-200 rounded-2xl p-6 md:p-10 shadow-sm">
+                <!-- Gerado Dinamicamente -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-6 border-t border-slate-800 text-center text-sm mt-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>&copy; 2026 Preposition Master. Criado como suporte definitivo para estudantes de língua inglesa.</p>
+        </div>
+    </footer>
+
+    <!-- BANCO DE DADOS DE QUESTÕES (Exatamente 200 questões, 10 por preposição) -->
+    <script>
+        const database = [
+            // ================= IN (TIME) =================
+            { prep: "in (time)", sentence: "The next summer Olympic games will take place ___ 2028.", translation: "Os próximos jogos Olímpicos de verão acontecerão ___ 2028.", options: ["in", "on", "at", "by"], answer: "in", explanation: "Usamos 'in' para anos específicos como '2028'." },
+            { prep: "in (time)", sentence: "I love drinking hot chocolate ___ the winter.", translation: "Eu amo beber chocolate quente ___ inverno.", options: ["in", "on", "at", "with"], answer: "in", explanation: "Usamos 'in' para estações do ano ('the winter', 'the summer')." },
+            { prep: "in (time)", sentence: "Our company was founded ___ December.", translation: "Nossa empresa foi fundada ___ dezembro.", options: ["on", "at", "in", "from"], answer: "in", explanation: "Meses do ano sem um dia específico exigem a preposição 'in'." },
+            { prep: "in (time)", sentence: "She always wakes up early ___ the morning.", translation: "Ela sempre acorda cedo ___ manhã.", options: ["at", "on", "in", "for"], answer: "in", explanation: "Usamos 'in the morning/afternoon/evening' para partes do dia." },
+            { prep: "in (time)", sentence: "The industrial revolution occurred ___ the 18th century.", translation: "A revolução industrial ocorreu ___ século XVIII.", options: ["in", "on", "at", "about"], answer: "in", explanation: "Séculos levam a preposição 'in'." },
+            { prep: "in (time)", sentence: "We live ___ the twenty-first century.", translation: "Nós vivemos ___ século vinte e um.", options: ["at", "on", "in", "by"], answer: "in", explanation: "Séculos e eras históricas exigem 'in'." },
+            { prep: "in (time)", sentence: "The flowers look absolutely beautiful ___ spring.", translation: "As flores ficam absolutamente lindas ___ primavera.", options: ["in", "on", "at", "from"], answer: "in", explanation: "Estações do ano sempre usam 'in'." },
+            { prep: "in (time)", sentence: "I will be back ___ ten minutes.", translation: "Eu estarei de volta ___ dez minutos.", options: ["at", "on", "in", "into"], answer: "in", explanation: "Usamos 'in' para indicar duração futura ('em dez minutos')." },
+            { prep: "in (time)", sentence: "Most people sleep ___ the night, but some work.", translation: "A maioria das pessoas dorme ___ noite, mas algumas trabalham.", options: ["in", "on", "at", "during"], answer: "during", altAnswer: "in", sentenceWithAlt: true, explanation: "Pode-se usar 'in the night' ou 'during the night' para se referir à duração da noite." },
+            { prep: "in (time)", sentence: "___ the afternoon, the temperature usually rises.", translation: "___ tarde, a temperatura geralmente sobe.", options: ["In", "On", "At", "By"], answer: "In", explanation: "Para partes do dia como 'the afternoon', usa-se 'In'." },
+
+            // ================= ON (TIME) =================
+            { prep: "on (time)", sentence: "My birthday is ___ October 25th.", translation: "Meu aniversário é ___ 25 de outubro.", options: ["in", "on", "at", "of"], answer: "on", explanation: "Datas completas (mês + dia) levam sempre 'on'." },
+            { prep: "on (time)", sentence: "We usually order pizza ___ Fridays.", translation: "Nós geralmente pedimos pizza ___ sextas-feiras.", options: ["in", "on", "at", "by"], answer: "on", explanation: "Dias da semana específicos exigem 'on'." },
+            { prep: "on (time)", sentence: "They will arrive ___ Christmas Day.", translation: "Eles chegarão ___ dia de Natal.", options: ["at", "in", "on", "for"], answer: "on", explanation: "Feriados acompanhados da palavra 'day' levam 'on' (Ex: Christmas Day)." },
+            { prep: "on (time)", sentence: "What are you doing ___ the weekend?", translation: "O que você vai fazer ___ fim de semana?", options: ["on", "in", "to", "by"], answer: "on", explanation: "No inglês americano, é padrão usar 'on the weekend'." },
+            { prep: "on (time)", sentence: "The contract was signed ___ a cold Tuesday.", translation: "O contrato foi assinado ___ uma terça-feira fria.", options: ["at", "in", "on", "during"], answer: "on", explanation: "Dias específicos mesmo qualificados por adjetivos usam 'on'." },
+            { prep: "on (time)", sentence: "We will have a test ___ Monday morning.", translation: "Nós teremos um teste ___ segunda-feira de manhã.", options: ["in", "at", "on", "from"], answer: "on", explanation: "Manhãs específicas qualificadas pelo dia da semana exigem 'on'." },
+            { prep: "on (time)", sentence: "They met ___ New Year's Eve.", translation: "Eles se conheceram ___ véspera de Ano Novo.", options: ["in", "on", "at", "within"], answer: "on", explanation: "Vésperas de feriados ('Eve') levam 'on'." },
+            { prep: "on (time)", sentence: "The shop is closed ___ holidays.", translation: "A loja fica fechada ___ feriados.", options: ["at", "in", "on", "by"], answer: "on", explanation: "Dias de feriado genéricos/específicos frequentemente levam 'on'." },
+            { prep: "on (time)", sentence: "I was born ___ a sunny morning in July.", translation: "Eu nasci ___ uma manhã ensolarada em julho.", options: ["on", "in", "at", "since"], answer: "on", explanation: "Refere-se a uma manhã de dia específico, por isso 'on'." },
+            { prep: "on (time)", sentence: "We have our English class ___ Thursdays.", translation: "Nós temos nossa aula de inglês ___ quintas-feiras.", options: ["at", "in", "on", "for"], answer: "on", explanation: "Dias da semana levam a preposição 'on'." },
+
+            // ================= AT (TIME) =================
+            { prep: "at (time)", sentence: "The match starts ___ 8:30 PM.", translation: "A partida começa ___ 20h30.", options: ["in", "on", "at", "to"], answer: "at", explanation: "Horários exatos exigem a preposição 'at'." },
+            { prep: "at (time)", sentence: "Children usually go to bed ___ midnight.", translation: "As crianças geralmente vão para a cama ___ meia-noite.", options: ["at", "in", "on", "by"], answer: "at", explanation: "Momentos exatos do dia como 'midnight' ou 'noon' usam 'at'." },
+            { prep: "at (time)", sentence: "The streets are beautifully decorated ___ Christmas.", translation: "As ruas são lindamente decoradas ___ Natal.", options: ["on", "in", "at", "for"], answer: "at", explanation: "Feriados sem a palavra 'day' no nome usam 'at' (refere-se ao período festivo)." },
+            { prep: "at (time)", sentence: "We need to solve this problem ___ the moment.", translation: "Precisamos resolver esse problema ___ momento.", options: ["in", "on", "at", "by"], answer: "at", explanation: "A expressão padrão é 'at the moment'." },
+            { prep: "at (time)", sentence: "What do you usually do ___ lunchtime?", translation: "O que você costuma fazer ___ hora do almoço?", options: ["in", "on", "at", "during"], answer: "at", explanation: "Horas de refeições específicas levam 'at'." },
+            { prep: "at (time)", sentence: "The owls hunt ___ night.", translation: "As corujas caçam ___ noite.", options: ["in", "on", "at", "by"], answer: "at", explanation: "A expressão fixa é sempre 'at night'." },
+            { prep: "at (time)", sentence: "The sunset is stunning ___ dusk.", translation: "O pôr do sol é deslumbrante ___ crepúsculo.", options: ["in", "on", "at", "to"], answer: "at", explanation: "Momentos de transição do dia como 'dusk' (crepúsculo) ou 'dawn' (alvorecer) usam 'at'." },
+            { prep: "at (time)", sentence: "___ the age of 18, he left his hometown.", translation: "___ idade de 18 anos, ele deixou sua cidade natal.", options: ["In", "On", "At", "By"], answer: "At", explanation: "Idades exatas são indicadas por 'at the age of'." },
+            { prep: "at (time)", sentence: "The concert will begin ___ the end of the day.", translation: "O show começará ___ final do dia.", options: ["in", "on", "at", "about"], answer: "at", explanation: "Expressões de pontos finais como 'at the end' exigem 'at'." },
+            { prep: "at (time)", sentence: "They fall asleep ___ the same time.", translation: "Eles dormem ___ mesmo tempo.", options: ["in", "on", "at", "with"], answer: "at", explanation: "Usamos 'at the same time' para ações simultâneas." },
+
+            // ================= IN (PLACE) =================
+            { prep: "in (place)", sentence: "Paris is a beautiful city located ___ France.", translation: "Paris é uma linda cidade localizada ___ França.", options: ["in", "on", "at", "to"], answer: "in", explanation: "Usamos 'in' para países, continentes e grandes regiões geográficas." },
+            { prep: "in (place)", sentence: "My laptop is ___ my backpack.", translation: "Meu laptop está ___ minha mochila.", options: ["on", "at", "in", "under"], answer: "in", explanation: "'In' representa que algo está dentro de um recipiente fechado." },
+            { prep: "in (place)", sentence: "She lives ___ New York.", translation: "Ela mora ___ Nova York.", options: ["at", "on", "in", "by"], answer: "in", explanation: "Cidades sempre exigem a preposição 'in'." },
+            { prep: "in (place)", sentence: "Who is that man standing ___ the corner of the room?", translation: "Quem é aquele homem de pé ___ canto da sala?", options: ["at", "on", "in", "by"], answer: "in", explanation: "Para o canto interno de um cômodo/área fechada usa-se 'in the corner'." },
+            { prep: "in (place)", sentence: "I left my keys ___ the car.", translation: "Eu deixei minhas chaves ___ carro.", options: ["at", "on", "in", "into"], answer: "in", explanation: "Dentro do veículo físico (espaço fechado) usa-se 'in'." },
+            { prep: "in (place)", sentence: "There are many fish ___ the ocean.", translation: "Há muitos peixes ___ oceano.", options: ["in", "on", "at", "under"], answer: "in", explanation: "Corpos d'água levam 'in' (dentro da água)." },
+            { prep: "in (place)", sentence: "He is waiting for you ___ the lobby.", translation: "Ele está esperando por você ___ saguão.", options: ["at", "on", "in", "over"], answer: "in", explanation: "Salas e cômodos internos usam 'in'." },
+            { prep: "in (place)", sentence: "I saw an interesting article ___ the newspaper.", translation: "Eu vi um artigo interessante ___ jornal.", options: ["at", "on", "in", "by"], answer: "in", explanation: "Mídias impressas (jornais, livros) exigem 'in the newspaper/book'." },
+            { prep: "in (place)", sentence: "The children are playing ___ the park.", translation: "As crianças estão brincando ___ parque.", options: ["at", "on", "in", "above"], answer: "in", explanation: "Áreas delimitadas ao ar livre usam comumente 'in'." },
+            { prep: "in (place)", sentence: "They have a beautiful house ___ the mountains.", translation: "Eles têm uma linda casa ___ montanhas.", options: ["at", "on", "in", "by"], answer: "in", explanation: "Regiões de montanha e campos usam 'in'." },
+
+            // ================= ON (PLACE) =================
+            { prep: "on (place)", sentence: "The picture is hanging ___ the wall.", translation: "O quadro está pendurado ___ parede.", options: ["in", "on", "at", "under"], answer: "on", explanation: "Paredes são superfícies verticais, portanto usam 'on'." },
+            { prep: "on (place)", sentence: "The island is located ___ the coast of Brazil.", translation: "A ilha fica localizada ___ costa do Brasil.", options: ["at", "in", "on", "by"], answer: "on", explanation: "Linhas costeiras e geográficas usam 'on'." },
+            { prep: "on (place)", sentence: "My office is ___ the fifth floor.", translation: "Meu escritório fica ___ quinto andar.", options: ["at", "in", "on", "under"], answer: "on", explanation: "Andares de edifícios usam sempre 'on'." },
+            { prep: "on (place)", sentence: "He is talking ___ his mobile phone.", translation: "Ele está falando ___ celular dele.", options: ["at", "in", "on", "by"], answer: "on", explanation: "Dispositivos eletrônicos e telas usam 'on the phone/computer/TV'." },
+            { prep: "on (place)", sentence: "There is some dust ___ the computer screen.", translation: "Há poeira ___ tela do computador.", options: ["in", "on", "at", "above"], answer: "on", explanation: "Superfície física da tela leva 'on'." },
+            { prep: "on (place)", sentence: "The commercial was shown ___ television.", translation: "O comercial foi exibido ___ televisão.", options: ["in", "at", "on", "by"], answer: "on", explanation: "Mídia transmitida por tela leva 'on television'." },
+            { prep: "on (place)", sentence: "We sat ___ the grass for a picnic.", translation: "Nós sentamos ___ grama para um piquenique.", options: ["in", "on", "at", "under"], answer: "on", explanation: "Gramado como superfície plana de apoio usa 'on'." },
+            { prep: "on (place)", sentence: "There are many vehicles ___ the road.", translation: "Há muitos veículos ___ estrada.", options: ["in", "on", "at", "into"], answer: "on", explanation: "Vias e superfícies de trânsito usam 'on'." },
+            { prep: "on (place)", sentence: "She lives ___ Broadway Street.", translation: "Ela mora ___ rua Broadway.", options: ["at", "in", "on", "by"], answer: "on", explanation: "Ruas e avenidas sem o número do endereço usam 'on'." },
+            { prep: "on (place)", sentence: "I bought this jacket because it was ___ sale.", translation: "Comprei essa jaqueta porque estava ___ promoção.", options: ["in", "at", "on", "for"], answer: "on", explanation: "A expressão estável para em promoção/oferta é 'on sale'." },
+
+            // ================= AT (PLACE) =================
+            { prep: "at (place)", sentence: "She is waiting for you ___ the bus stop.", translation: "Ela está esperando por você ___ ponto de ônibus.", options: ["in", "on", "at", "by"], answer: "at", explanation: "Pontos de referência específicos no espaço público usam 'at'." },
+            { prep: "at (place)", sentence: "He lives ___ 125 Baker Street.", translation: "Ele mora ___ rua Baker, número 125.", options: ["in", "on", "at", "by"], answer: "at", explanation: "Endereços com número exato exigem 'at'." },
+            { prep: "at (place)", sentence: "I will meet you ___ the entrance of the mall.", translation: "Vou te encontrar ___ entrada do shopping.", options: ["in", "on", "at", "into"], answer: "at", explanation: "Pontos específicos como portas ou entradas usam 'at'." },
+            { prep: "at (place)", sentence: "They are currently ___ school.", translation: "Eles estão atualmente ___ escola.", options: ["in", "on", "at", "to"], answer: "at", explanation: "Instituições como locais de atividade habitual usam 'at school'." },
+            { prep: "at (place)", sentence: "My brother works ___ the local bank.", translation: "Meu irmão trabalha ___ banco local.", options: ["in", "on", "at", "by"], answer: "at", explanation: "Estabelecimentos comerciais/institucionais como ponto de trabalho usam 'at'." },
+            { prep: "at (place)", sentence: "Turn left ___ the next traffic light.", translation: "Vire à esquerda ___ próximo semáforo.", options: ["in", "on", "at", "to"], answer: "at", explanation: "Marcos físicos específicos na rua usam 'at'." },
+            { prep: "at (place)", sentence: "She is sitting ___ her desk studying.", translation: "Ela está sentada ___ sua mesa estudando.", options: ["in", "on", "at", "under"], answer: "at", explanation: "Estar próximo a um móvel para realizar uma atividade correspondente usa 'at'." },
+            { prep: "at (place)", sentence: "We had a great dinner ___ a modern restaurant.", translation: "Tivemos um ótimo jantar ___ restaurante moderno.", options: ["in", "on", "at", "by"], answer: "at", explanation: "Ponto comercial visitado para jantar usa 'at'." },
+            { prep: "at (place)", sentence: "There is someone knocking ___ the front door.", translation: "Tem alguém batendo ___ porta da frente.", options: ["in", "on", "at", "into"], answer: "at", explanation: "A expressão padrão para bater à porta é 'knocking at the door'." },
+            { prep: "at (place)", sentence: "I left my wallet ___ the doctor's clinic.", translation: "Esqueci minha carteira ___ clínica do médico.", options: ["in", "on", "at", "by"], answer: "at", explanation: "Locais específicos de atendimento profissional usam 'at'." },
+
+            // ================= UNDER =================
+            { prep: "under", sentence: "The key was hidden ___ the doormat.", translation: "A chave estava escondida ___ capacho.", options: ["under", "below", "behind", "on"], answer: "under", explanation: "Debaixo de, com contato físico ou cobertura direta." },
+            { prep: "under", sentence: "They stood ___ an umbrella to shield from the rain.", translation: "Eles ficaram ___ guarda-chuva para se proteger da chuva.", options: ["under", "below", "between", "next to"], answer: "under", explanation: "Estar diretamente abaixo de uma cobertura." },
+            { prep: "under", sentence: "The boat sailed ___ the suspension bridge.", translation: "O barco navegou ___ ponte suspensa.", options: ["under", "below", "through", "across"], answer: "under", explanation: "Passar por baixo de uma estrutura física." },
+            { prep: "under", sentence: "He is currently working ___ a lot of pressure.", translation: "Ele está atualmente trabalhando ___ muita pressão.", options: ["under", "below", "with", "without"], answer: "under", explanation: "Uso figurado: estar sujeito a condições de controle ou estresse ('under pressure')." },
+            { prep: "under", sentence: "The kids built a secret fort ___ the dining table.", translation: "As crianças construíram um forte secreto ___ mesa de jantar.", options: ["under", "below", "behind", "among"], answer: "under", explanation: "Debaixo do tampo da mesa." },
+            { prep: "under", sentence: "The submarine is deep ___ the water.", translation: "O submarino está profundo ___ água.", options: ["under", "below", "in", "into"], answer: "under", explanation: "Debaixo da superfície da água." },
+            { prep: "under", sentence: "Minors are those ___ the age of 18.", translation: "Menores de idade são aqueles ___ idade de 18 anos.", options: ["under", "below", "behind", "at"], answer: "under", explanation: "Para quantidades, pesos e idades inferiores, o correto é 'under'." },
+            { prep: "under", sentence: "The dog likes to sleep ___ the bed.", translation: "O cachorro gosta de dormir ___ cama.", options: ["under", "below", "behind", "next to"], answer: "under", explanation: "Debaixo do vão da cama." },
+            { prep: "under", sentence: "We are living ___ the same sky.", translation: "Nós estamos vivendo ___ mesmo céu.", options: ["under", "below", "in", "at"], answer: "under", explanation: "Estar abaixo da cúpula celeste ('under the sky')." },
+            { prep: "under", sentence: "The road is currently ___ construction.", translation: "A estrada está atualmente ___ construção.", options: ["under", "below", "in", "by"], answer: "under", explanation: "Expressão fixa para processos em andamento: 'under construction'." },
+
+            // ================= BELOW =================
+            { prep: "below", sentence: "The temperature drop was ___ freezing point last night.", translation: "A queda de temperatura ficou ___ ponto de congelamento ontem à noite.", options: ["under", "below", "behind", "at"], answer: "below", explanation: "Usamos 'below' para escalas de medição ou níveis (como temperatura)." },
+            { prep: "below", sentence: "Please do not write anything ___ the dotted line.", translation: "Por favor, não escreva nada ___ linha pontilhada.", options: ["under", "below", "behind", "in front of"], answer: "below", explanation: "Abaixo de um marco em um papel ou plano visual." },
+            { prep: "below", sentence: "From the airplane window, the clouds were far ___ us.", translation: "Da janela do avião, as nuvens estavam muito ___ nós.", options: ["under", "below", "behind", "at"], answer: "below", explanation: "Abaixo em termos de altitude ou posição relativa elevada." },
+            { prep: "below", sentence: "The scuba diver explored the reef 20 meters ___ sea level.", translation: "O mergulhador explorou o recife 20 metros ___ nível do mar.", options: ["under", "below", "in", "at"], answer: "below", explanation: "Escala relativa ao nível do mar usa sempre 'below sea level'." },
+            { prep: "below", sentence: "His grades this semester were well ___ average.", translation: "As notas dele neste semestre ficaram bem ___ média.", options: ["under", "below", "behind", "from"], answer: "below", explanation: "Comparação em relação a padrões ou estatísticas usa 'below average'." },
+            { prep: "below", sentence: "The treasure chest is buried just ___ the castle's dungeon.", translation: "O baú do tesouro está enterrado logo ___ masmorra do castelo.", options: ["under", "below", "behind", "at"], answer: "below", explanation: "Em nível físico inferior em uma estrutura vertical." },
+            { prep: "below", sentence: "The valley lies deep ___ the mountain peak.", translation: "O vale fica profundo ___ pico da montanha.", options: ["under", "below", "behind", "to"], answer: "below", explanation: "Diferença geográfica de nível altimétrico." },
+            { prep: "below", sentence: "The office manager is ___ the director in the corporate hierarchy.", translation: "O gerente de escritório está ___ diretor na hierarquia corporativa.", options: ["under", "below", "behind", "at"], answer: "below", explanation: "Uso hierárquico abstrato de nível inferior." },
+            { prep: "below", sentence: "Her apartment is directly ___ mine, so I hear her steps.", translation: "O apartamento dela é diretamente ___ meu, então ouço seus passos.", options: ["under", "below", "behind", "by"], answer: "below", explanation: "Nível inferior em edifícios residenciais." },
+            { prep: "below", sentence: "The sun disappeared ___ the horizon.", translation: "O sol desapareceu ___ horizonte.", options: ["under", "below", "behind", "to"], answer: "below", explanation: "Abaixo de uma linha referencial visual ('below the horizon')." },
+
+            // ================= BETWEEN =================
+            { prep: "between", sentence: "The bakery is located ___ the pharmacy and the park.", translation: "A padaria fica localizada ___ farmácia e o parque.", options: ["between", "among", "next to", "behind"], answer: "between", explanation: "'Between' indica posição intermediária entre dois pontos distintos." },
+            { prep: "between", sentence: "I cannot choose ___ the chocolate cake and the fruit pie.", translation: "Não consigo escolher ___ bolo de chocolate e a torta de frutas.", options: ["between", "among", "with", "about"], answer: "between", explanation: "Escolha entre duas opções claras exige 'between'." },
+            { prep: "between", sentence: "The secret is strictly ___ you and me.", translation: "O segredo é estritamente ___ você e eu.", options: ["between", "among", "with", "by"], answer: "between", explanation: "Relação mútua envolvendo apenas duas pessoas." },
+            { prep: "between", sentence: "The train runs daily ___ London and Edinburgh.", translation: "O trem passa diariamente ___ Londres e Edimburgo.", options: ["between", "among", "through", "across"], answer: "between", explanation: "Trajeto ligando dois destinos geográficos." },
+            { prep: "between", sentence: "There is a massive economic gap ___ the two nations.", translation: "Existe uma enorme diferença econômica ___ as duas nações.", options: ["between", "among", "with", "from"], answer: "between", explanation: "Comparação ou relação entre duas entidades." },
+            { prep: "between", sentence: "The kids stood in a line, with the tallest ___ them.", translation: "As crianças ficaram em linha, com a mais alta ___ elas.", options: ["between", "among", "behind", "in front of"], answer: "between", explanation: "No meio físico de outras pessoas em uma fileira." },
+            { prep: "between", sentence: "I will call you ___ 2:00 PM and 3:00 PM.", translation: "Vou te ligar ___ 14h e 15h.", options: ["between", "among", "at", "during"], answer: "between", explanation: "Intervalo temporal delimitado por dois pontos de hora." },
+            { prep: "between", sentence: "We need to find a balance ___ work and personal life.", translation: "Precisamos encontrar um equilíbrio ___ trabalho e vida pessoal.", options: ["between", "among", "with", "about"], answer: "between", explanation: "Equilíbrio ou relação de balanço entre dois polos." },
+            { prep: "between", sentence: "Our dog sleeps on the floor ___ our single beds.", translation: "Nosso cachorro dorme no chão ___ nossas camas de solteiro.", options: ["between", "among", "behind", "next to"], answer: "between", explanation: "Espaço físico delimitado por dois móveis." },
+            { prep: "between", sentence: "The negotiations ___ the two companies failed.", translation: "As negociações ___ as duas empresas falharam.", options: ["between", "among", "with", "by"], answer: "between", explanation: "Interação bilateral entre duas partes." },
+
+            // ================= AMONG =================
+            { prep: "among", sentence: "The explorer found a rare flower ___ the thick jungle plants.", translation: "O explorador encontrou uma flor rara ___ plantas densas da selva.", options: ["between", "among", "through", "with"], answer: "among", explanation: "No meio ou rodeado por um grupo de múltiplos elementos desordenados." },
+            { prep: "among", sentence: "She is very popular ___ her classmates.", translation: "Ela é muito popular ___ seus colegas de classe.", options: ["between", "among", "with", "by"], answer: "among", explanation: "Aceitação ou popularidade em meio a um grupo coletivo." },
+            { prep: "among", sentence: "The profit was divided equally ___ the four business partners.", translation: "O lucro foi dividido igualmente ___ os quatro parceiros de negócios.", options: ["between", "among", "to", "for"], answer: "among", explanation: "Distribuição entre três ou mais participantes de um grupo." },
+            { prep: "among", sentence: "I felt comfortable standing ___ so many friendly people.", translation: "Eu me senti confortável de pé ___ tantas pessoas amigáveis.", options: ["between", "among", "behind", "in front of"], answer: "among", explanation: "Estar rodeado de forma integrada a uma multidão." },
+            { prep: "among", sentence: "___ other things, they discussed the budget.", translation: "___ outras coisas, eles discutiram o orçamento.", options: ["Between", "Among", "About", "With"], answer: "Among", explanation: "Expressão fixa: 'Among other things' (Dentre outras coisas)." },
+            { prep: "among", sentence: "There is a thief ___ us!", translation: "Há um ladrão ___ nós!", options: ["between", "among", "behind", "with"], answer: "among", explanation: "Fazer parte de um coletivo interno indefinido." },
+            { prep: "among", sentence: "A red building stood out ___ the grey skyscrapers.", translation: "Um prédio vermelho se destacava ___ arranha-céus cinzas.", options: ["between", "among", "through", "with"], answer: "among", explanation: "Diferenciação no meio de um grupo volumoso de objetos." },
+            { prep: "among", sentence: "She was the brightest student ___ all the competitors.", translation: "Ela era a estudante mais brilhante ___ todos os competidores.", options: ["between", "among", "from", "at"], answer: "among", explanation: "Destacar-se dentro de um conjunto amplo." },
+            { prep: "among", sentence: "Diseases can spread rapidly ___ crowded populations.", translation: "Doenças podem se espalhar rapidamente ___ populações aglomeradas.", options: ["between", "among", "into", "through"], answer: "among", explanation: "Disseminação em meio a uma massa coletiva." },
+            { prep: "among", sentence: "The traditions are passed down ___ generations of the tribe.", translation: "As tradições são passadas ___ gerações da tribo.", options: ["between", "among", "to", "for"], answer: "among", explanation: "Circulação em meio a múltiplos ciclos temporais ou grupos." },
+
+            // ================= IN FRONT OF =================
+            { prep: "in front of", sentence: "I always park my car right ___ the house.", translation: "Sempre estaciono meu carro bem ___ casa.", options: ["behind", "next to", "in front of", "under"], answer: "in front of", explanation: "Posicionado do lado de fora dianteiro." },
+            { prep: "in front of", sentence: "She stood ___ the mirror for an hour getting ready.", translation: "Ela ficou de pé ___ espelho por uma hora se arrumando.", options: ["behind", "in front of", "next to", "at"], answer: "in front of", explanation: "Ficar encarando ou diante de uma superfície." },
+            { prep: "in front of", sentence: "The teacher stood ___ the class to deliver the lecture.", translation: "O professor ficou de pé ___ classe para ministrar a palestra.", options: ["behind", "among", "in front of", "next to"], answer: "in front of", explanation: "Estar diante de um público." },
+            { prep: "in front of", sentence: "Don't speak about this ___ the children.", translation: "Não fale sobre isso ___ crianças.", options: ["behind", "in front of", "next to", "between"], answer: "in front of", explanation: "Estar na presença visual ou auditiva direta de alguém." },
+            { prep: "in front of", sentence: "The bus stopped right ___ the museum gate.", translation: "O ônibus parou bem ___ portão do museu.", options: ["in front of", "behind", "into", "through"], answer: "in front of", explanation: "Diante de um portão." },
+            { prep: "in front of", sentence: "We placed a modern sofa ___ the television.", translation: "Nós colocamos um sofá moderno ___ televisão.", options: ["behind", "in front of", "next to", "at"], answer: "in front of", explanation: "De frente para a tela." },
+            { prep: "in front of", sentence: "I had to wait ___ a long line at the bank.", translation: "Tive que esperar na fila, com pessoas ___ mim.", options: ["behind", "in front of", "next to", "between"], answer: "in front of", explanation: "Pessoas posicionadas adiante de você na fila." },
+            { prep: "in front of", sentence: "The protesters gathered ___ the presidential palace.", translation: "Os manifestantes se reuniram ___ palácio presidencial.", options: ["behind", "in front of", "into", "through"], answer: "in front of", explanation: "Na parte frontal externa de um prédio público." },
+            { prep: "in front of", sentence: "Keep your eyes ___ you while driving.", translation: "Mantenha seus olhos ___ você ao dirigir.", options: ["behind", "in front of", "next to", "above"], answer: "in front of", explanation: "Mirar adiante no trajeto espacial." },
+            { prep: "in front of", sentence: "He knelt down ___ her to propose.", translation: "Ele se ajoelhou ___ ela para fazer a proposta.", options: ["behind", "in front of", "beside", "against"], answer: "in front of", explanation: "Ajoelhar-se diante da pessoa amada." },
+
+            // ================= BEHIND =================
+            { prep: "behind", sentence: "The sun disappeared ___ the thick dark clouds.", translation: "O sol desapareceu ___ nuvens escuras e densas.", options: ["in front of", "behind", "under", "below"], answer: "behind", explanation: "Ocultado por trás de uma barreira visual." },
+            { prep: "behind", sentence: "He hid the present ___ his back to surprise her.", translation: "Ele escondeu o presente ___ suas costas para surpreendê-la.", options: ["behind", "in front of", "next to", "under"], answer: "behind", explanation: "Por trás do corpo físico." },
+            { prep: "behind", sentence: "My office is located right ___ the central station.", translation: "Meu escritório fica localizado bem ___ estação central.", options: ["behind", "in front of", "into", "through"], answer: "behind", explanation: "Na parte traseira externa ou quarteirão posterior." },
+            { prep: "behind", sentence: "Who is that person standing ___ you in the photo?", translation: "Quem é aquela pessoa de pé ___ você na foto?", options: ["in front of", "behind", "next to", "between"], answer: "behind", explanation: "Posicionado na parte de trás." },
+            { prep: "behind", sentence: "The project is falling ___ schedule.", translation: "O projeto está ficando ___ cronograma.", options: ["under", "below", "behind", "at"], answer: "behind", explanation: "Uso abstrato de atraso: 'behind schedule'." },
+            { prep: "behind", sentence: "He is the creative genius ___ the new brand identity.", translation: "Ele é o gênio criativo ___ nova identidade de marca.", options: ["behind", "in front of", "with", "by"], answer: "behind", explanation: "Uso abstrato de responsabilidade oculta ou suporte ('behind the scenes')." },
+            { prep: "behind", sentence: "Don't leave any trash ___ after the picnic.", translation: "Não deixe nenhum lixo para ___ após o piquenique.", options: ["behind", "below", "under", "after"], answer: "behind", explanation: "Expressão para deixar algo para trás: 'leave behind'." },
+            { prep: "behind", sentence: "The dog was chasing its tail, spinning ___ its own body.", translation: "O cachorro estava perseguindo o rabo, dando voltas ___ si mesmo.", options: ["behind", "in front of", "around", "towards"], answer: "behind", altAnswer: "behind", explanation: "Posição posterior em relação ao ponto de foco." },
+            { prep: "behind", sentence: "I shut the door ___ me as I walked out.", translation: "Fechei a porta ___ mim ao sair.", options: ["behind", "in front of", "under", "below"], answer: "behind", explanation: "Fechar a porta pelas costas." },
+            { prep: "behind", sentence: "She is the driving force ___ this great initiative.", translation: "Ela é a força motriz ___ essa grande iniciativa.", options: ["behind", "in front of", "by", "for"], answer: "behind", explanation: "Estar na retaguarda dando suporte e energia ao projeto." },
+
+            // ================= TO =================
+            { prep: "to", sentence: "We are traveling ___ Canada next winter.", translation: "Nós vamos viajar ___ Canadá no próximo inverno.", options: ["to", "into", "for", "at"], answer: "to", explanation: "Indica destino final ou movimento em direção a um país." },
+            { prep: "to", sentence: "She walked directly ___ the manager to complain.", translation: "Ela caminhou diretamente ___ gerente para reclamar.", options: ["to", "into", "towards", "at"], answer: "to", explanation: "Movimento com destino direto a uma pessoa." },
+            { prep: "to", sentence: "Can you send this document ___ the client immediately?", translation: "Pode enviar este documento ___ cliente imediatamente?", options: ["for", "to", "at", "by"], answer: "to", explanation: "Destinatário de uma correspondência ou arquivo." },
+            { prep: "to", sentence: "He pointed ___ the mountain peak.", translation: "Ele apontou ___ topo da montanha.", options: ["at", "to", "into", "through"], answer: "to", altAnswer: "at", explanation: "Apontar para uma direção usa-se 'to' ou 'at'." },
+            { prep: "to", sentence: "Please return the books ___ the shelf.", translation: "Por favor, devolva os livros ___ prateleira.", options: ["to", "for", "into", "at"], answer: "to", explanation: "Movimento de retorno a um destino original." },
+            { prep: "to", sentence: "I go ___ the gym three times a week.", translation: "Eu vou ___ academia três vezes por semana.", options: ["to", "at", "in", "for"], answer: "to", explanation: "Verbos de movimento habitual como 'go' exigem 'to'." },
+            { prep: "to", sentence: "They dedicated the victory ___ their loyal supporters.", translation: "Eles dedicaram a vitória ___ seus apoiadores leais.", options: ["to", "for", "by", "with"], answer: "to", explanation: "Dedicação de algo a um beneficiário." },
+            { prep: "to", sentence: "The path leads down ___ the lake.", translation: "O caminho leva ___ lago.", options: ["to", "into", "through", "across"], answer: "to", explanation: "Conduzir a um ponto de destino físico." },
+            { prep: "to", sentence: "He listened closely ___ the audio files.", translation: "Ele escutou atentamente ___ arquivos de áudio.", options: ["to", "at", "for", "with"], answer: "to", explanation: "O verbo 'listen' exige fixamente a preposição 'to'." },
+            { prep: "to", sentence: "The company exported its products ___ Asian markets.", translation: "A empresa exportou seus produtos ___ mercados asiáticos.", options: ["to", "for", "into", "at"], answer: "to", explanation: "Envio de mercadorias com destino comercial." },
+
+            // ================= INTO =================
+            { prep: "into", sentence: "The magician jumped ___ the swimming pool.", translation: "O mágico pulou ___ piscina.", options: ["in", "into", "to", "inside"], answer: "into", explanation: "Movimento cruzando o limite externo para o interior de um espaço tridimensional." },
+            { prep: "into", sentence: "She poured the fresh juice ___ the glass.", translation: "Ela despejou o suco fresco ___ copo.", options: ["in", "into", "to", "through"], answer: "into", explanation: "Transferência líquida para o interior de um recipiente." },
+            { prep: "into", sentence: "We walked ___ the dark forest with a flashlight.", translation: "Nós caminhamos ___ floresta escura com uma lanterna.", options: ["in", "into", "to", "through"], answer: "into", explanation: "Entrar caminhando no perímetro de uma floresta." },
+            { prep: "into", sentence: "He translated the entire book ___ Japanese.", translation: "Ele traduziu o livro inteiro ___ japonês.", options: ["to", "into", "for", "by"], answer: "into", explanation: "Transformação de estado ou idioma usa 'translate into'." },
+            { prep: "into", sentence: "The caterpillar transformed ___ a beautiful butterfly.", translation: "A lagarta se transformou ___ uma linda borboleta.", options: ["to", "into", "in", "by"], answer: "into", explanation: "Mudança profunda de forma ou natureza ('transform into')." },
+            { prep: "into", sentence: "She threw the garbage ___ the trash can.", translation: "Ela jogou o lixo ___ lata de lixo.", options: ["in", "into", "to", "inside"], answer: "into", explanation: "Movimento de arremesso para dentro." },
+            { prep: "into", sentence: "The car crashed ___ a concrete lamp post.", translation: "O carro bateu ___ um poste de concreto.", options: ["at", "to", "into", "against"], answer: "into", explanation: "Colidir violentamente contra um objeto sólido ('crash into')." },
+            { prep: "into", sentence: "Let's dive deep ___ the details of this legal case.", translation: "Vamos mergulhar fundo ___ detalhes deste caso jurídico.", options: ["in", "into", "to", "through"], answer: "into", explanation: "Uso figurado de investigar a fundo ('dive into details')." },
+            { prep: "into", sentence: "He ran ___ an old high school friend at the mall.", translation: "Ele esbarrou [encontrou por acaso] ___ um velho amigo de escola no shopping.", options: ["with", "at", "into", "against"], answer: "into", explanation: "Expressão para encontrar alguém de surpresa: 'run into'." },
+            { prep: "into", sentence: "Water turns ___ ice at zero degrees Celsius.", translation: "A água se transforma ___ gelo a zero graus Celsius.", options: ["to", "into", "in", "by"], answer: "into", explanation: "Mudança física de estado da matéria ('turn into')." },
+
+            // ================= OUT OF =================
+            { prep: "out of", sentence: "The dog ran ___ the house into the yard.", translation: "O cachorro correu ___ casa para o quintal.", options: ["out of", "from", "outside", "away"], answer: "out of", explanation: "Movimento de saída de um espaço fechado para o exterior." },
+            { prep: "out of", sentence: "He took a clean notebook ___ his backpack.", translation: "Ele tirou um caderno limpo ___ sua mochila.", options: ["from", "out of", "away", "off"], answer: "out of", explanation: "Extrair algo do interior de um compartimento." },
+            { prep: "out of", sentence: "She is currently ___ town for business.", translation: "Ela está atualmente ___ cidade a negócios.", options: ["out of", "from", "outside", "away"], answer: "out of", explanation: "Estar fora de uma área geográfica urbana ('out of town')." },
+            { prep: "out of", sentence: "The old elevator is temporarily ___ order.", translation: "O velho elevador está temporariamente ___ serviço [quebrado].", options: ["out of", "without", "no", "off"], answer: "out of", explanation: "Fora de funcionamento: 'out of order'." },
+            { prep: "out of", sentence: "Nine ___ ten doctors recommend this new medicine.", translation: "Nove ___ dez médicos recomendam este novo remédio.", options: ["from", "out of", "of", "between"], answer: "out of", explanation: "Proporção ou estatística extraída de um total ('nine out of ten')." },
+            { prep: "out of", sentence: "We can't print because the device is ___ paper.", translation: "Não podemos imprimir porque o aparelho está ___ papel.", options: ["without", "out of", "no", "off"], answer: "out of", explanation: "Ficar sem estoque de um recurso: 'out of paper/money/time'." },
+            { prep: "out of", sentence: "He threw the ball ___ the window.", translation: "Ele jogou a bola ___ janela.", options: ["through", "out of", "from", "outside"], answer: "out of", explanation: "Arremessar de dentro para fora cruzando a abertura." },
+            { prep: "out of", sentence: "She stepped ___ the car to stretch her legs.", translation: "Ela saiu ___ carro para alongar as pernas.", options: ["from", "out of", "away", "off"], answer: "out of", explanation: "Desembarcar de um veículo de pequeno porte." },
+            { prep: "out of", sentence: "I bought this vintage camera ___ curiosity.", translation: "Comprei essa câmera antiga ___ curiosidade.", options: ["by", "for", "out of", "from"], answer: "out of", explanation: "Motivação psicológica abstrata geradora de ação ('out of curiosity/respect')." },
+            { prep: "out of", sentence: "The athlete is currently ___ breath after the sprint.", translation: "O atleta está atualmente ___ fôlego após a corrida de velocidade.", options: ["without", "out of", "no", "off"], answer: "out of", explanation: "Falta de recurso físico: 'out of breath' (sem fôlego)." },
+
+            // ================= THROUGH =================
+            { prep: "through", sentence: "They had to walk ___ a dense jungle to reach the camp.", translation: "Eles tiveram que caminhar ___ selva densa para chegar ao acampamento.", options: ["across", "through", "along", "to"], answer: "through", explanation: "Atravessar movimentando-se em ambiente 3D cercado de obstáculos." },
+            { prep: "through", sentence: "The sunlight streamed ___ the window glass.", translation: "A luz do sol fluiu ___ vidro da janela.", options: ["across", "through", "into", "by"], answer: "through", explanation: "Atravessar um obstáculo translúcido ou físico." },
+            { prep: "through", sentence: "We drove ___ the long mountain tunnel.", translation: "Nós dirigimos ___ longo túnel da montanha.", options: ["across", "through", "along", "by"], answer: "through", explanation: "Atravessar uma estrutura tubular aberta nas pontas." },
+            { prep: "through", sentence: "I learned about the vacancy ___ a close friend.", translation: "Fiquei sabendo da vaga ___ amigo próximo.", options: ["by", "through", "for", "with"], answer: "through", explanation: "Intermediação de comunicação ou canal de informação ('through a friend')." },
+            { prep: "through", sentence: "The river flows ___ the entire valley.", translation: "O rio flui ___ vale inteiro.", options: ["across", "through", "along", "into"], answer: "through", explanation: "Percorrer toda a extensão interna de um território." },
+            { prep: "through", sentence: "We went ___ a lot of challenges last year.", translation: "Nós passamos ___ muitos desafios no ano passado.", options: ["by", "across", "through", "with"], answer: "through", explanation: "Uso figurado para vivenciar experiências difíceis ('go through challenges')." },
+            { prep: "through", sentence: "She read ___ the entire document to find errors.", translation: "Ela leu ___ documento inteiro para encontrar erros.", options: ["through", "across", "along", "into"], answer: "through", explanation: "Ler de ponta a ponta com rigor ('read through')." },
+            { prep: "through", sentence: "He looked ___ the telescope to see the moon.", translation: "Ele olhou ___ telescópio para ver a lua.", options: ["by", "across", "through", "into"], answer: "through", explanation: "Olhar através de lentes ou aparelhos ópticos." },
+            { prep: "through", sentence: "The nail went straight ___ the wooden board.", translation: "O prego passou direto ___ tábua de madeira.", options: ["across", "through", "into", "by"], answer: "through", explanation: "Perfuração completa de material." },
+            { prep: "through", sentence: "He got the promotion ___ hard work and dedication.", translation: "Ele conseguiu a promoção ___ trabalho duro e dedicação.", options: ["by", "through", "for", "with"], answer: "through", explanation: "Causa ou método indireto de conquista." },
+
+            // ================= ACROSS =================
+            { prep: "across", sentence: "We need to build a new bridge ___ the wide river.", translation: "Precisamos construir uma nova ponte ___ rio largo.", options: ["through", "across", "along", "over"], answer: "across", explanation: "Cruzar horizontalmente de uma margem/lado a outro." },
+            { prep: "across", sentence: "The kids ran ___ the street without looking.", translation: "As crianças correram ___ rua sem olhar.", options: ["through", "across", "along", "into"], answer: "across", explanation: "Atravessar uma superfície plana de trânsito de um lado para o outro." },
+            { prep: "across", sentence: "The supermarket is located just ___ the road.", translation: "O supermercado fica localizado bem ___ estrada [do outro lado].", options: ["through", "across", "along", "beside"], answer: "across", explanation: "Estar posicionado do outro lado de uma via ('across the road')." },
+            { prep: "across", sentence: "He swam ___ the entire lake in under an hour.", translation: "Ele nadou ___ lago inteiro em menos de uma hora.", options: ["through", "across", "along", "into"], answer: "across", explanation: "Cruzar uma massa d'água superficial de ponta a ponta." },
+            { prep: "across", sentence: "There are branches of this company ___ the country.", translation: "Há filiais desta empresa ___ país.", options: ["through", "across", "along", "around"], answer: "across", explanation: "Dispersão por toda a extensão geográfica ('across the country')." },
+            { prep: "across", sentence: "We walked ___ the open field to reach the farm.", translation: "Caminhamos ___ campo aberto para chegar à fazenda.", options: ["through", "across", "along", "into"], answer: "across", explanation: "Cruzar uma superfície aberta de relevo plano." },
+            { prep: "across", sentence: "I came ___ a rare vintage book at the local market.", translation: "Eu deparei-me [encontrei por acaso] ___ um livro antigo raro no mercado local.", options: ["with", "across", "by", "into"], answer: "across", explanation: "Expressão para achar por acaso: 'come across'." },
+            { prep: "across", sentence: "The shadow stretched ___ the kitchen floor.", translation: "A sombra se estendeu ___ chão da cozinha.", options: ["through", "across", "along", "over"], answer: "across", explanation: "Cobrir uma superfície plana transversalmente." },
+            { prep: "across", sentence: "They shouted to each other ___ the crowded room.", translation: "Eles gritaram um para o outro ___ sala cheia.", options: ["through", "across", "along", "into"], answer: "across", explanation: "Enviar uma mensagem ou olhar cortando o espaço de um lado a outro." },
+            { prep: "across", sentence: "We spread the blueprint ___ the meeting table.", translation: "Espalhamos a planta ___ mesa de reunião.", options: ["through", "across", "along", "on"], answer: "across", explanation: "Cobrir transversalmente uma superfície plana de móvel." },
+
+            // ================= WITH =================
+            { prep: "with", sentence: "I prefer to drink my black coffee ___ a drop of milk.", translation: "Prefiro tomar meu café preto ___ gota de leite.", options: ["with", "without", "for", "by"], answer: "with", explanation: "Inclusão ou combinação de ingredientes." },
+            { prep: "with", sentence: "She went to the concert ___ her best friends.", translation: "Ela foi ao show ___ seus melhores amigos.", options: ["with", "without", "by", "for"], answer: "with", explanation: "Indica companhia física de pessoas." },
+            { prep: "with", sentence: "You should handle that fragile glass box ___ extreme care.", translation: "Você deve manusear aquela caixa de vidro frágil ___ extremo cuidado.", options: ["with", "without", "by", "for"], answer: "with", explanation: "Modo ou comportamento adotado na ação ('with care')." },
+            { prep: "with", sentence: "He cut the birthday cake ___ a sharp knife.", translation: "Ele cortou o bolo de aniversário ___ faca afiada.", options: ["by", "with", "through", "for"], answer: "with", explanation: "Instrumento físico usado para executar um trabalho manual." },
+            { prep: "with", sentence: "The manager is highly satisfied ___ your progress.", translation: "O gerente está altamente satisfeito ___ seu progresso.", options: ["with", "about", "for", "by"], answer: "with", explanation: "Adjetivos de sentimento em relação a algo usam 'satisfied with'." },
+            { prep: "with", sentence: "She is a beautiful girl ___ blue eyes and blonde hair.", translation: "Ela é uma linda garota ___ olhos azuis e cabelo loiro.", options: ["with", "without", "by", "of"], answer: "with", explanation: "Possuir características corporais ou atributos visuais específicos." },
+            { prep: "with", sentence: "We are currently dealing ___ a complicated technical issue.", translation: "Estamos atualmente lidando ___ problema técnico complicado.", options: ["with", "about", "for", "by"], answer: "with", explanation: "O verbo 'deal' exige a preposição 'with' (lidar com)." },
+            { prep: "with", sentence: "He wrote the signature ___ a blue fountain pen.", translation: "Ele escreveu a assinatura ___ caneta-tinteiro azul.", options: ["by", "with", "through", "for"], answer: "with", explanation: "Instrumento de escrita exige 'with'." },
+            { prep: "with", sentence: "I agree entirely ___ your proposed solution.", translation: "Concordo inteiramente ___ sua solução proposta.", options: ["with", "about", "to", "for"], answer: "with", explanation: "Concordar com opiniões ou pessoas: 'agree with'." },
+            { prep: "with", sentence: "The mountain peaks are covered ___ thick snow.", translation: "Os picos das montanhas estão cobertos ___ neve espessa.", options: ["by", "with", "of", "in"], answer: "with", explanation: "Estar revestido de um material físico ('covered with')." },
+
+            // ================= WITHOUT =================
+            { prep: "without", sentence: "It is impossible to survive ___ water and oxygen.", translation: "É impossível sobreviver ___ água e oxigênio.", options: ["with", "without", "by", "for"], answer: "without", explanation: "Ausência absoluta ou privação de elementos vitais." },
+            { prep: "without", sentence: "She walked out of the house ___ her car keys.", translation: "Ela saiu de casa ___ chaves do carro.", options: ["with", "without", "by", "off"], answer: "without", explanation: "Não estar portando um objeto pessoal." },
+            { prep: "without", sentence: "He solved the complex math puzzle ___ any help.", translation: "Ele resolveu o enigma matemático complexo ___ qualquer ajuda.", options: ["with", "without", "by", "through"], answer: "without", explanation: "Execução independente de apoio." },
+            { prep: "without", sentence: "We had to spend the cold night ___ heating.", translation: "Tivemos que passar a noite fria ___ aquecimento.", options: ["with", "without", "by", "for"], answer: "without", explanation: "Falta de recurso de infraestrutura." },
+            { prep: "without", sentence: "I cannot imagine my life ___ music.", translation: "Não consigo imaginar minha vida ___ música.", options: ["with", "without", "for", "about"], answer: "without", explanation: "Exclusão abstrata de paixões ou conceitos." },
+            { prep: "without", sentence: "They left the restaurant ___ paying their bill.", translation: "Eles saíram do restaurante ___ pagar a conta.", options: ["without", "with", "by", "for"], answer: "without", explanation: "Ações negligenciadas ou não realizadas (exige verbo com -ing após)." },
+            { prep: "without", sentence: "The young children went swimming ___ adult supervision.", translation: "As crianças pequenas foram nadar ___ supervisão de um adulto.", options: ["with", "without", "by", "under"], answer: "without", explanation: "Falta de controle profissional ou de segurança." },
+            { prep: "without", sentence: "He managed to pass the exam ___ studying much.", translation: "Ele conseguiu passar no exame ___ estudar muito.", options: ["without", "by", "with", "through"], answer: "without", explanation: "Alcançar resultado omitindo uma etapa preparatória comum." },
+            { prep: "without", sentence: "The meeting proceeded ___ the chief marketing officer.", translation: "A reunião prosseguiu ___ diretor de marketing.", options: ["with", "without", "by", "for"], answer: "without", explanation: "Ausência de um participante chave." },
+            { prep: "without", sentence: "You cannot enter this private building ___ a valid badge.", translation: "Você não pode entrar neste prédio privado ___ crachá válido.", options: ["with", "without", "by", "through"], answer: "without", explanation: "Falta de requisito obrigatório de segurança." },
+
+            // ================= FOR =================
+            { prep: "for", sentence: "This beautifully wrapped package is ___ you.", translation: "Este pacote lindamente embrulhado é ___ você.", options: ["to", "for", "with", "by"], answer: "for", explanation: "Destinatário beneficiário de uma oferta ou presente." },
+            { prep: "for", sentence: "She has been studying English ___ five years.", translation: "Ela estuda inglês ___ cinco anos.", options: ["since", "for", "during", "at"], answer: "for", explanation: "Duração temporal de um processo ou estado continuo." },
+            { prep: "for", sentence: "He works diligently ___ a multinational technology firm.", translation: "Ele trabalha diligentemente ___ empresa de tecnologia multinacional.", options: ["to", "for", "at", "by"], answer: "for", explanation: "Trabalhar em benefício ou como funcionário de uma marca ('work for')." },
+            { prep: "for", sentence: "I need to go to the store ___ some fresh bread.", translation: "Preciso ir à loja ___ pão fresco.", options: ["to", "for", "with", "by"], answer: "for", explanation: "Propósito ou finalidade de uma viagem de compras." },
+            { prep: "for", sentence: "The city is famous ___ its beautiful historical monuments.", translation: "A cidade é famosa ___ seus belos monumentos históricos.", options: ["by", "for", "with", "about"], answer: "for", explanation: "Adjetivos de reputação exigem a preposição 'famous for'." },
+            { prep: "for", sentence: "He apologized sincerely ___ his late arrival.", translation: "Ele se desculpou sinceramente ___ chegada tardia.", options: ["to", "for", "about", "by"], answer: "for", explanation: "Desculpar-se por um erro ou falha cometida ('apologize for')." },
+            { prep: "for", sentence: "We must prepare thoroughly ___ the upcoming job interview.", translation: "Devemos nos preparar minuciosamente ___ próxima entrevista de emprego.", options: ["to", "for", "with", "at"], answer: "for", explanation: "Preparar-se visando um evento futuro ('prepare for')." },
+            { prep: "for", sentence: "Exercise is extremely beneficial ___ your cardiovascular health.", translation: "O exercício é extremamente benéfico ___ sua saúde cardiovascular.", options: ["to", "for", "with", "by"], answer: "for", explanation: "Efeito positivo de utilidade a um sistema ou saúde." },
+            { prep: "for", sentence: "I bought these new running shoes ___ thirty dollars.", translation: "Comprei estes novos tênis de corrida ___ trinta dólares.", options: ["by", "for", "with", "at"], answer: "for", explanation: "Troca financeira ou valor pago por um item." },
+            { prep: "for", sentence: "What is this strange metal tool used ___?", translation: "Para que é usada esta ferramenta de metal estranha ___?", options: ["to", "for", "with", "by"], answer: "for", explanation: "Finalidade funcional de um objeto ('used for')." },
+
+            // ================= BY =================
+            { prep: "by", sentence: "This amazing oil painting was created ___ a local artist.", translation: "Esta pintura a óleo incrível foi criada ___ artista local.", options: ["with", "by", "through", "for"], answer: "by", explanation: "Voz passiva indicando o agente causador da ação criativa." },
+            { prep: "by", sentence: "They decided to travel to the countryside ___ train.", translation: "Eles decidiram viajar para o interior ___ trem.", options: ["with", "by", "in", "on"], answer: "by", explanation: "Meio de transporte genérico sem artigos ('by train/bus/car')." },
+            { prep: "by", sentence: "You must complete the tax reports ___ next Monday.", translation: "Você deve concluir os relatórios fiscais ___ próxima segunda-feira.", options: ["until", "by", "at", "to"], answer: "by", explanation: "Prazo final de entrega que significa 'no mais tardar em'." },
+            { prep: "by", sentence: "The beautiful cottage is located ___ the calm lake.", translation: "O lindo chalé fica localizado ___ lago calmo.", options: ["next", "by", "at", "in"], answer: "by", explanation: "Posicionamento físico de extrema proximidade que significa 'ao lado de'." },
+            { prep: "by", sentence: "She improved her spoken English ___ practicing daily.", translation: "Ela melhorou seu inglês falado ___ praticando diariamente.", options: ["by", "with", "through", "for"], answer: "by", explanation: "Modo operacional ou técnica direta usada para atingir um resultado." },
+            { prep: "by", sentence: "We managed to enter the theater ___ accident.", translation: "Conseguimos entrar no teatro ___ acidente.", options: ["by", "for", "with", "through"], answer: "by", explanation: "Expressão para ações acidentais ou não planejadas: 'by accident'." },
+            { prep: "by", sentence: "The book was published ___ a famous editing house.", translation: "O livro foi publicado ___ famosa editora.", options: ["with", "by", "through", "for"], answer: "by", explanation: "Agente corporativo publicador da obra." },
+            { prep: "by", sentence: "I always pay for my grocery purchases ___ credit card.", translation: "Sempre pago pelas compras de supermercado ___ cartão de crédito.", options: ["with", "by", "through", "in"], answer: "by", explanation: "Métodos financeiros eletrônicos de pagamento ('by credit card')." },
+            { prep: "by", sentence: "The output of the factory increased ___ 15 percent.", translation: "A produção da fábrica aumentou ___ 15 por cento.", options: ["by", "at", "with", "for"], answer: "by", explanation: "Margem ou taxa de alteração quantitativa em métricas." },
+            { prep: "by", sentence: "He lives all ___ himself in a small apartment.", translation: "Ele mora sozinho ___ si mesmo em um pequeno apartamento.", options: ["with", "by", "for", "without"], answer: "by", explanation: "Expressão fixa para solidão ou independência: 'by himself'." },
+
+            // ================= ABOUT =================
+            { prep: "about", sentence: "We had a long discussion ___ the new budget.", translation: "Tivemos uma longa discussão ___ novo orçamento.", options: ["for", "about", "with", "by"], answer: "about", explanation: "Assunto ou tópico central de um debate ou conversa." },
+            { prep: "about", sentence: "I don't know much ___ the ancient history of Asia.", translation: "Não sei muito ___ história antiga da Ásia.", options: ["for", "about", "of", "with"], answer: "about", explanation: "Grau de conhecimento sobre um assunto ('know about')." },
+            { prep: "about", sentence: "The movie is ___ a young wizard and his adventures.", translation: "O filme é ___ jovem bruxo e suas aventuras.", options: ["for", "about", "by", "with"], answer: "about", explanation: "Enredo ou temática central de uma obra artística." },
+            { prep: "about", sentence: "The flight will take ___ three hours to arrive.", translation: "O voo levará ___ três horas para chegar.", options: ["about", "for", "by", "at"], answer: "about", explanation: "Aproximação quantitativa ou estimativa numérica ('about three hours')." },
+            { prep: "about", sentence: "She is very excited ___ her upcoming trip to Italy.", translation: "Ela está muito animada ___ próxima viagem à Itália.", options: ["with", "about", "for", "to"], answer: "about", explanation: "Sentimento motivado por um evento futuro ('excited about')." },
+            { prep: "about", sentence: "What are you thinking ___?", translation: "No que você está pensando ___?", options: ["to", "about", "for", "by"], answer: "about", explanation: "Foco ou conteúdo da atividade mental ('think about')." },
+            { prep: "about", sentence: "He is always complaining ___ the cold weather.", translation: "Ele está sempre reclamando ___ tempo frio.", options: ["about", "for", "with", "by"], answer: "about", explanation: "Reclamar de um fator ou incômodo ('complain about')." },
+            { prep: "about", sentence: "The book contains 200 pages ___ prepositions.", translation: "O livro contém 200 páginas ___ preposições.", options: ["for", "about", "of", "with"], answer: "about", explanation: "Tema abordado em um texto explicativo." },
+            { prep: "about", sentence: "I am really sorry ___ breaking your coffee cup.", translation: "Sinto muito ___ quebrar sua xícara de café.", options: ["for", "about", "with", "by"], answer: "about", explanation: "Expressão de lamento por uma ação acidental ('sorry about')." },
+            { prep: "about", sentence: "The train is ___ to leave, so please hurry up.", translation: "O trem está prestes ___ partir, então por favor apresse-se.", options: ["to", "for", "about", "by"], answer: "about", sentenceWithAlt: true, altAnswer: "about", explanation: "Expressão fixa de iminência de ação: 'be about to' (estar prestes a)." },
+
+            // ================= FROM =================
+            { prep: "from", sentence: "She is originally ___ a small town in Canada.", translation: "Ela é originalmente ___ pequena cidade no Canadá.", options: ["of", "from", "by", "at"], answer: "from", explanation: "Ponto de origem geográfica ou nascimento de uma pessoa." },
+            { prep: "from", sentence: "The train travels daily ___ Rome to Milan.", translation: "O trem viaja diariamente ___ Roma a Milão.", options: ["from", "to", "at", "by"], answer: "from", explanation: "Ponto de partida físico de um trajeto ('from Rome to Milian')." },
+            { prep: "from", sentence: "I received a long email ___ my boss this morning.", translation: "Recebi um e-mail longo ___ meu chefe esta manhã.", options: ["of", "from", "by", "for"], answer: "from", explanation: "Remetente ou emissor de uma correspondência." },
+            { prep: "from", sentence: "He took a small wooden box ___ the top shelf.", translation: "Ele tirou uma pequena caixa de madeira ___ prateleira superior.", options: ["from", "out of", "away", "off"], answer: "from", explanation: "Ponto de retirada de um item de sua posição de repouso." },
+            { prep: "from", sentence: "We must protect wildlife ___ environmental destruction.", translation: "Devemos proteger a vida selvagem ___ destruição ambiental.", options: ["against", "from", "with", "by"], answer: "from", explanation: "Ação de afastar ou resguardar algo contra um risco ('protect from')." },
+            { prep: "from", sentence: "The store is open ___ 9:00 AM to 6:00 PM.", translation: "A loja fica aberta ___ 9h às 18h.", options: ["at", "from", "by", "since"], answer: "from", explanation: "Ponto de início de um intervalo de horário de funcionamento." },
+            { prep: "from", sentence: "My opinion is completely different ___ yours.", translation: "Minha opinião é completamente diferente ___ sua.", options: ["of", "from", "with", "to"], answer: "from", explanation: "Diferenciação comparativa padrão exige 'different from'." },
+            { prep: "from", sentence: "I translated this poem directly ___ French.", translation: "Traduzi este poema diretamente ___ francês.", options: ["of", "from", "by", "out"], answer: "from", explanation: "Idioma original de onde foi extraído o texto ('translate from French')." },
+            { prep: "from", sentence: "He is currently recovering ___ a severe knee injury.", translation: "Ele está atualmente se recuperando ___ grave lesão no joelho.", options: ["of", "from", "with", "by"], answer: "from", explanation: "Processo de cura de uma enfermidade ou trauma ('recover from')." },
+            { prep: "from", sentence: "You can see the ocean clearly ___ my balcony.", translation: "Você pode ver o oceano claramente ___ minha varanda.", options: ["at", "from", "by", "through"], answer: "from", explanation: "Perspectiva ou ponto de observação física." }
+        ];
+
+        // Mapeamento de preposições para visualização amigável por categoria no Modo Impressão
+        const categories = {
+            "Tempo (Time)": ["in (time)", "on (time)", "at (time)"],
+            "Lugar e Posição (Place & Position)": ["in (place)", "on (place)", "at (place)", "under", "below", "between", "among", "in front of", "behind"],
+            "Direção e Movimento (Direction & Movement)": ["to", "into", "out of", "through", "across"],
+            "Outras Relações (Other Connections)": ["with", "without", "for", "by", "about", "from"]
+        };
+
+        // Estado do Aplicativo Interativo
+        let currentFilteredQuestions = [...database];
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let questionsAnswered = 0;
+        let answeredList = {}; // Mantém controle das questões respondidas no treino {index: {correct: true/false, chosen: ""}}
+
+        // Gerenciamento de Abas
+        function switchTab(tabName) {
+            // Reset de estilos das abas
+            document.getElementById('tab-visual').className = "py-4 px-2 focus:outline-none transition-all flex items-center gap-2 text-slate-500 hover:text-slate-800";
+            document.getElementById('tab-interactive').className = "py-4 px-2 focus:outline-none transition-all flex items-center gap-2 text-slate-500 hover:text-slate-800";
+            document.getElementById('tab-print').className = "py-4 px-2 focus:outline-none transition-all flex items-center gap-2 text-slate-500 hover:text-slate-800";
+            
+            // Ocultar seções
+            document.getElementById('content-visual').classList.add('hidden');
+            document.getElementById('content-interactive').classList.add('hidden');
+            document.getElementById('content-print').classList.add('hidden');
+
+            // Ativar aba clicada
+            document.getElementById('tab-' + tabName).className = "tab-active py-4 px-2 focus:outline-none transition-all flex items-center gap-2";
+            document.getElementById('content-' + tabName).classList.remove('hidden');
+
+            if (tabName === 'interactive') {
+                renderInteractiveQuestion();
+            } else if (tabName === 'print') {
+                renderPrintLayout();
+            }
+        }
+
+        // ================= SISTEMA INTERATIVO (QUIZ) =================
+
+        function filterInteractive(category) {
+            // Reset classes dos botões de filtro
+            const buttons = ['filter-all', 'filter-tempo', 'filter-lugar', 'filter-movimento', 'filter-conexoes'];
+            buttons.forEach(id => {
+                document.getElementById(id).className = "bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-4 py-2 rounded-lg transition";
+            });
+
+            if (category === 'all') {
+                currentFilteredQuestions = [...database];
+                document.getElementById('filter-all').className = "bg-indigo-600 text-white text-xs font-semibold px-4 py-2 rounded-lg transition shadow";
+            } else if (category === 'Tempo') {
+                currentFilteredQuestions = database.filter(q => q.prep.includes('time'));
+                document.getElementById('filter-tempo').className = "bg-indigo-600 text-white text-xs font-semibold px-4 py-2 rounded-lg transition shadow";
+            } else if (category === 'Lugar') {
+                currentFilteredQuestions = database.filter(q => q.prep.includes('place') || ['under', 'below', 'between', 'among', 'in front of', 'behind'].includes(q.prep));
+                document.getElementById('filter-lugar').className = "bg-indigo-600 text-white text-xs font-semibold px-4 py-2 rounded-lg transition shadow";
+            } else if (category === 'Movimento') {
+                currentFilteredQuestions = database.filter(q => ['to', 'into', 'out of', 'through', 'across'].includes(q.prep));
+                document.getElementById('filter-movimento').className = "bg-indigo-600 text-white text-xs font-semibold px-4 py-2 rounded-lg transition shadow";
+            } else if (category === 'Conexões') {
+                currentFilteredQuestions = database.filter(q => ['with', 'without', 'for', 'by', 'about', 'from'].includes(q.prep));
+                document.getElementById('filter-conexoes').className = "bg-indigo-600 text-white text-xs font-semibold px-4 py-2 rounded-lg transition shadow";
+            }
+
+            currentQuestionIndex = 0;
+            renderInteractiveQuestion();
+        }
+
+        function renderInteractiveQuestion() {
+            if (currentFilteredQuestions.length === 0) return;
+
+            const question = currentFilteredQuestions[currentQuestionIndex];
+            
+            // Header e metadados
+            document.getElementById('quiz-preposition-badge').innerText = question.prep.replace(" (time)", "").replace(" (place)", "");
+            document.getElementById('quiz-progress-text').innerText = `Questão ${currentQuestionIndex + 1} de ${currentFilteredQuestions.length}`;
+            
+            // Barra de progresso
+            const percent = ((currentQuestionIndex + 1) / currentFilteredQuestions.length) * 100;
+            document.getElementById('quiz-progress-bar').style.width = `${percent}%`;
+
+            // Frases e Traduções
+            document.getElementById('quiz-question-sentence').innerText = question.sentence;
+            document.getElementById('quiz-translation-help').innerHTML = `<i class="fa-regular fa-lightbulb"></i> Tradução aproximada: "${question.translation}"`;
+
+            // Renderizar opções de botões
+            const optionsContainer = document.getElementById('quiz-options-container');
+            optionsContainer.innerHTML = '';
+
+            const isAnswered = answeredList[question.sentence] !== undefined;
+
+            question.options.forEach(option => {
+                const button = document.createElement('button');
+                button.className = "w-full text-left p-4 rounded-xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/50 font-semibold transition text-base flex justify-between items-center";
+                button.innerText = option;
+                
+                if (isAnswered) {
+                    button.disabled = true;
+                    const ansData = answeredList[question.sentence];
+                    if (option === question.answer) {
+                        button.className = "w-full text-left p-4 rounded-xl border border-emerald-500 bg-emerald-50 text-emerald-900 font-bold flex justify-between items-center";
+                        button.innerHTML = `<span>${option}</span> <i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>`;
+                    } else if (option === ansData.chosen && ansData.chosen !== question.answer) {
+                        button.className = "w-full text-left p-4 rounded-xl border border-red-500 bg-red-50 text-red-900 font-semibold flex justify-between items-center";
+                        button.innerHTML = `<span>${option}</span> <i class="fa-solid fa-circle-xmark text-red-600 text-lg"></i>`;
+                    } else {
+                        button.className = "w-full text-left p-4 rounded-xl border border-slate-100 bg-slate-50 text-slate-400 flex justify-between items-center";
+                    }
+                } else {
+                    button.onclick = () => selectOption(option, question);
+                }
+                optionsContainer.appendChild(button);
+            });
+
+            // Feedback area
+            const feedbackBox = document.getElementById('quiz-feedback');
+            if (isAnswered) {
+                const ansData = answeredList[question.sentence];
+                feedbackBox.classList.remove('hidden');
+                if (ansData.correct) {
+                    feedbackBox.className = "mt-6 p-5 rounded-xl border border-emerald-100 bg-emerald-50/50 text-emerald-950";
+                    document.getElementById('feedback-icon').innerHTML = '<i class="fa-solid fa-circle-check text-emerald-600 text-2xl"></i>';
+                    document.getElementById('feedback-title').innerText = "Excelente! Resposta Correta.";
+                } else {
+                    feedbackBox.className = "mt-6 p-5 rounded-xl border border-red-100 bg-red-50/50 text-red-950";
+                    document.getElementById('feedback-icon').innerHTML = '<i class="fa-solid fa-circle-xmark text-red-600 text-2xl"></i>';
+                    document.getElementById('feedback-title').innerText = "Ops! Resposta Incorreta.";
+                }
+                document.getElementById('feedback-explanation').innerText = question.explanation;
+            } else {
+                feedbackBox.classList.add('hidden');
+            }
+        }
+
+        function selectOption(chosenOption, question) {
+            const correct = chosenOption === question.answer;
+            
+            if (correct) {
+                score++;
+            }
+            questionsAnswered++;
+            
+            // Salvar no estado de respondidos
+            answeredList[question.sentence] = {
+                correct: correct,
+                chosen: chosenOption
+            };
+
+            // Atualizar contadores visuais
+            document.getElementById('score-counter').innerText = `${score} / ${questionsAnswered}`;
+
+            // Re-render para mostrar feedback e desativar botões
+            renderInteractiveQuestion();
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < currentFilteredQuestions.length - 1) {
+                currentQuestionIndex++;
+                renderInteractiveQuestion();
+            }
+        }
+
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderInteractiveQuestion();
+            }
+        }
+
+        function resetScore() {
+            if (confirm("Deseja mesmo resetar sua pontuação e respostas de treino?")) {
+                score = 0;
+                questionsAnswered = 0;
+                answeredList = {};
+                document.getElementById('score-counter').innerText = "0 / 0";
+                currentQuestionIndex = 0;
+                renderInteractiveQuestion();
+            }
+        }
+
+        // ================= SISTEMA DE APOSTILA (PRINTABLE) =================
+
+        function renderPrintLayout() {
+            const container = document.getElementById('print-exercises-container');
+            container.innerHTML = '';
+
+            let counter = 1;
+            const answersToPrint = [];
+
+            // Agrupar e listar questões conforme a estrutura planejada
+            for (const [catName, preps] of Object.entries(categories)) {
+                const catHeader = document.createElement('div');
+                catHeader.className = "border-b-2 border-indigo-600 pb-2 mb-6 mt-8";
+                catHeader.innerHTML = `<h2 class="text-2xl font-bold text-slate-900">${catName}</h2>`;
+                container.appendChild(catHeader);
+
+                preps.forEach(prepKey => {
+                    const prepQuestions = database.filter(q => q.prep === prepKey);
+                    
+                    const prepGroup = document.createElement('div');
+                    prepGroup.className = "mb-8 pl-4 border-l-4 border-slate-200";
+                    
+                    const formattedName = prepKey.replace(" (time)", " (Tempo)").replace(" (place)", " (Espaço/Lugar)").toUpperCase();
+                    prepGroup.innerHTML = `<h3 class="text-lg font-bold text-indigo-700 mb-4">Exercícios de Fixação: Preposição "${formattedName}"</h3>`;
+                    
+                    const list = document.createElement('div');
+                    list.className = "space-y-4";
+
+                    prepQuestions.forEach((q) => {
+                        const qIndex = counter++;
+                        
+                        const item = document.createElement('div');
+                        item.className = "p-3 hover:bg-slate-50 rounded-lg transition text-slate-800";
+                        
+                        // Substituindo ___ por uma linha para preenchimento manual
+                        const fillSentence = q.sentence.replace("___", "________________");
+                        
+                        item.innerHTML = `
+                            <p class="font-semibold text-base mb-1">${qIndex}. ${fillSentence}</p>
+                            <p class="text-xs text-slate-500 italic mb-2">Tradução: "${q.translation}"</p>
+                            <div class="flex gap-4 text-xs font-mono text-slate-600">
+                                <span>a) ( &nbsp; ) ${q.options[0]}</span>
+                                <span>b) ( &nbsp; ) ${q.options[1]}</span>
+                                <span>c) ( &nbsp; ) ${q.options[2]}</span>
+                                <span>d) ( &nbsp; ) ${q.options[3]}</span>
+                            </div>
+                        `;
+                        
+                        list.appendChild(item);
+
+                        // Registrar resposta correspondente para a seção de gabarito
+                        answersToPrint.push({
+                            num: qIndex,
+                            prep: formattedName,
+                            ans: q.answer,
+                            explanation: q.explanation
+                        });
+                    });
+
+                    prepGroup.appendChild(list);
+                    container.appendChild(prepGroup);
+                });
+            }
+
+            // Sessão do Gabarito no Final
+            const gabaritoDiv = document.createElement('div');
+            gabaritoDiv.className = "mt-12 pt-8 border-t-2 border-dashed border-slate-300";
+            gabaritoDiv.innerHTML = `
+                <div class="flex items-center gap-2 mb-6">
+                    <i class="fa-solid fa-key text-indigo-600 text-2xl"></i>
+                    <h2 class="text-2xl font-bold text-slate-900">Gabarito Oficial e Explicativo</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="gabarito-grid"></div>
+            `;
+            container.appendChild(gabaritoDiv);
+
+            const grid = document.getElementById('gabarito-grid');
+            answersToPrint.forEach(item => {
+                const answerCard = document.createElement('div');
+                answerCard.className = "p-4 bg-slate-50 border border-slate-100 rounded-xl text-xs";
+                answerCard.innerHTML = `
+                    <div class="flex justify-between items-center font-bold mb-1">
+                        <span class="text-slate-700">Questão ${item.num} (${item.prep})</span>
+                        <span class="bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded text-sm">Resposta: ${item.ans}</span>
+                    </div>
+                    <p class="text-slate-600 font-medium">${item.explanation}</p>
+                `;
+                grid.appendChild(answerCard);
+            });
+        }
+
+        // Inicialização
+        window.onload = () => {
+            renderInteractiveQuestion();
+        };
+    </script>
+</body>
+</html>
